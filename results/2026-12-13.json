@@ -1,0 +1,388 @@
+[
+  {
+    "url": "https://iq.bcitechstore.com/",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T20:49:46.390Z",
+    "psi_mobile": {
+      "lab": {
+        "lcp_ms": 4743.5,
+        "fcp_ms": 2736,
+        "cls": 0.013239562896088401,
+        "tbt_ms": 74.5,
+        "si_ms": 6431.32983423923,
+        "tti_ms": 9776.1,
+        "page_load_ms": 10813,
+        "dom_content_loaded_ms": 1456
+      },
+      "scores": {
+        "performance": 0.73,
+        "accessibility": 0.83,
+        "best_practices": 0.96,
+        "seo": 0.92
+      },
+      "field": null
+    },
+    "psi_desktop": {
+      "lab": {
+        "lcp_ms": 970,
+        "fcp_ms": 579,
+        "cls": 0.00163902774532074,
+        "tbt_ms": 1.5,
+        "si_ms": 3545.5825478133966,
+        "tti_ms": 1843.4,
+        "page_load_ms": 10520,
+        "dom_content_loaded_ms": 937
+      },
+      "scores": {
+        "performance": 0.9,
+        "accessibility": 0.75,
+        "best_practices": 0.96,
+        "seo": 0.92
+      },
+      "field": null
+    },
+    "lighthouse_cli": {
+      "lcp_ms": 2719.9175,
+      "fcp_ms": 981.9449999999999,
+      "cls": 0.008605264601087936,
+      "tbt_ms": 2818.9999999999995,
+      "si_ms": 2309.705893323652,
+      "tti_ms": 7198.889999999999,
+      "performance_score": 0.67,
+      "page_load_ms": 1202,
+      "dom_content_loaded_ms": 221
+    },
+    "errors": []
+  },
+  {
+    "url": "https://ps.bcitechstore.com/",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T20:51:10.307Z",
+    "psi_mobile": {
+      "lab": {
+        "lcp_ms": 9613,
+        "fcp_ms": 2725,
+        "cls": 0.0033062728246087457,
+        "tbt_ms": 8.5,
+        "si_ms": 5554.334790612973,
+        "tti_ms": 12981.850000000002,
+        "page_load_ms": 10598,
+        "dom_content_loaded_ms": 1038
+      },
+      "scores": {
+        "performance": 0.66,
+        "accessibility": 0.84,
+        "best_practices": 0.92,
+        "seo": 0.92
+      },
+      "field": {
+        "lcp_ms": 2379,
+        "fid_ms": null,
+        "inp_ms": 95,
+        "cls": null,
+        "fcp_ms": 2143,
+        "ttfb_ms": 1741
+      }
+    },
+    "psi_desktop": {
+      "lab": {
+        "lcp_ms": 1068,
+        "fcp_ms": 575,
+        "cls": 0.0021476783760467954,
+        "tbt_ms": 0,
+        "si_ms": 2357.2427616036002,
+        "tti_ms": 1113.3000000000002,
+        "page_load_ms": 10429,
+        "dom_content_loaded_ms": 683
+      },
+      "scores": {
+        "performance": 0.93,
+        "accessibility": 0.75,
+        "best_practices": 0.96,
+        "seo": 0.92
+      },
+      "field": {
+        "lcp_ms": 2486,
+        "fid_ms": null,
+        "inp_ms": 53,
+        "cls": 0.14,
+        "fcp_ms": 2251,
+        "ttfb_ms": 1905
+      }
+    },
+    "lighthouse_cli": {
+      "lcp_ms": 2620.451,
+      "fcp_ms": 970.634,
+      "cls": 0.006438365979149368,
+      "tbt_ms": 1033,
+      "si_ms": 1092.866949999991,
+      "tti_ms": 5512.868,
+      "performance_score": 0.75,
+      "page_load_ms": 356,
+      "dom_content_loaded_ms": 131
+    },
+    "errors": []
+  },
+  {
+    "url": "https://www.tracking.me/",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T20:52:23.986Z",
+    "psi_mobile": {
+      "lab": {
+        "lcp_ms": 1352,
+        "fcp_ms": 1352,
+        "cls": 0.02508689919471955,
+        "tbt_ms": 301,
+        "si_ms": 5749.703234311637,
+        "tti_ms": 8124.6,
+        "page_load_ms": 3371,
+        "dom_content_loaded_ms": 1333
+      },
+      "scores": {
+        "performance": 0.88,
+        "accessibility": 0.94,
+        "best_practices": 1,
+        "seo": 1
+      },
+      "field": null
+    },
+    "psi_desktop": {
+      "lab": {
+        "lcp_ms": 353.0006082431156,
+        "fcp_ms": 353.0006082431156,
+        "cls": 0.02579101543671653,
+        "tbt_ms": 312.180760434951,
+        "si_ms": 2130.8067980281085,
+        "tti_ms": 2426.7174286877575,
+        "page_load_ms": 2210,
+        "dom_content_loaded_ms": 1227
+      },
+      "scores": {
+        "performance": 0.82,
+        "accessibility": 0.95,
+        "best_practices": 1,
+        "seo": 1
+      },
+      "field": null
+    },
+    "lighthouse_cli": {
+      "lcp_ms": 3224.6649999999995,
+      "fcp_ms": 1379.1409999999998,
+      "cls": 0.025397765193112116,
+      "tbt_ms": 1278.0639999999994,
+      "si_ms": 6444.069056995138,
+      "tti_ms": 10092.906600000002,
+      "performance_score": 0.62,
+      "page_load_ms": 2174,
+      "dom_content_loaded_ms": 1210
+    },
+    "errors": []
+  },
+  {
+    "url": "https://theeyesongroup.com/",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T20:53:36.863Z",
+    "psi_mobile": {
+      "lab": {
+        "lcp_ms": 2776.0115295405335,
+        "fcp_ms": 2115.0083851203885,
+        "cls": 0,
+        "tbt_ms": 0,
+        "si_ms": 6938.403762889597,
+        "tti_ms": 2828.511774106545,
+        "page_load_ms": 5428,
+        "dom_content_loaded_ms": 5422
+      },
+      "scores": {
+        "performance": 0.87,
+        "accessibility": 0.85,
+        "best_practices": 0.88,
+        "seo": 0.92
+      },
+      "field": {
+        "lcp_ms": 4078,
+        "fid_ms": null,
+        "inp_ms": 129,
+        "cls": null,
+        "fcp_ms": 2804,
+        "ttfb_ms": 1039
+      }
+    },
+    "psi_desktop": {
+      "lab": {
+        "lcp_ms": 641.0239186253978,
+        "fcp_ms": 496.0170847324269,
+        "cls": 0.004295108763534585,
+        "tbt_ms": 0,
+        "si_ms": 971.1870421503089,
+        "tti_ms": 653.0244311673706,
+        "page_load_ms": 668,
+        "dom_content_loaded_ms": 497
+      },
+      "scores": {
+        "performance": 0.99,
+        "accessibility": 0.91,
+        "best_practices": 0.88,
+        "seo": 0.92
+      },
+      "field": {
+        "lcp_ms": 3941,
+        "fid_ms": null,
+        "inp_ms": 76,
+        "cls": 0.19,
+        "fcp_ms": 2830,
+        "ttfb_ms": 1482
+      }
+    },
+    "lighthouse_cli": {
+      "lcp_ms": 6196.2747,
+      "fcp_ms": 3217.9650999999994,
+      "cls": 0,
+      "tbt_ms": 8,
+      "si_ms": 3485.2165099958943,
+      "tti_ms": 6230.081880000002,
+      "performance_score": 0.71,
+      "page_load_ms": 1006,
+      "dom_content_loaded_ms": 767
+    },
+    "errors": []
+  },
+  {
+    "url": "https://shakersa.com/",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T20:54:26.390Z",
+    "psi_mobile": {
+      "lab": {
+        "lcp_ms": 3001.0041401883873,
+        "fcp_ms": 2418.0032201465237,
+        "cls": 0.004105694886938611,
+        "tbt_ms": 264.5,
+        "si_ms": 9463.25873211561,
+        "tti_ms": 15938.412547070922,
+        "page_load_ms": 8061,
+        "dom_content_loaded_ms": 5952
+      },
+      "scores": {
+        "performance": 0.78,
+        "accessibility": 0.81,
+        "best_practices": 1,
+        "seo": 0.85
+      },
+      "field": {
+        "lcp_ms": 5056,
+        "fid_ms": null,
+        "inp_ms": 210,
+        "cls": 0.01,
+        "fcp_ms": 4979,
+        "ttfb_ms": 4426
+      }
+    },
+    "psi_desktop": {
+      "lab": {
+        "lcp_ms": 621.0024343785182,
+        "fcp_ms": 527.0018032433468,
+        "cls": 0.006377745137935697,
+        "tbt_ms": 1444.5000000000014,
+        "si_ms": 4520.283856970406,
+        "tti_ms": 4270.751081946009,
+        "page_load_ms": 10189,
+        "dom_content_loaded_ms": 7025
+      },
+      "scores": {
+        "performance": 0.61,
+        "accessibility": 0.84,
+        "best_practices": 1,
+        "seo": 0.85
+      },
+      "field": {
+        "lcp_ms": 5288,
+        "fid_ms": null,
+        "inp_ms": 103,
+        "cls": 0.01,
+        "fcp_ms": 5032,
+        "ttfb_ms": 4516
+      }
+    },
+    "lighthouse_cli": {
+      "lcp_ms": 4602.532499999999,
+      "fcp_ms": 3335.4239999999995,
+      "cls": 0.0016307171381930285,
+      "tbt_ms": 1558.5000000000036,
+      "si_ms": 9496.296423039836,
+      "tti_ms": 21441.406974999998,
+      "performance_score": 0.43,
+      "page_load_ms": 6737,
+      "dom_content_loaded_ms": 5423
+    },
+    "errors": []
+  },
+  {
+    "url": "https://jo.bcitechstore.com/",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T20:56:30.705Z",
+    "psi_mobile": {
+      "lab": {
+        "lcp_ms": 14185.5,
+        "fcp_ms": 2870,
+        "cls": 0.001395755862114419,
+        "tbt_ms": 3,
+        "si_ms": 4663.7832589092895,
+        "tti_ms": 17247.4,
+        "page_load_ms": 883,
+        "dom_content_loaded_ms": 880
+      },
+      "scores": {
+        "performance": 0.67,
+        "accessibility": 0.84,
+        "best_practices": 0.88,
+        "seo": 0.92
+      },
+      "field": {
+        "lcp_ms": 3034,
+        "fid_ms": null,
+        "inp_ms": 204,
+        "cls": 0.01,
+        "fcp_ms": 2734,
+        "ttfb_ms": 2456
+      }
+    },
+    "psi_desktop": {
+      "lab": {
+        "lcp_ms": 1191,
+        "fcp_ms": 581,
+        "cls": 0.002498690526394959,
+        "tbt_ms": 34,
+        "si_ms": 1857.0268639410415,
+        "tti_ms": 2088,
+        "page_load_ms": 1336,
+        "dom_content_loaded_ms": 1332
+      },
+      "scores": {
+        "performance": 0.94,
+        "accessibility": 0.73,
+        "best_practices": 0.96,
+        "seo": 0.92
+      },
+      "field": {
+        "lcp_ms": 3055,
+        "fid_ms": null,
+        "inp_ms": 61,
+        "cls": 0.14,
+        "fcp_ms": 2913,
+        "ttfb_ms": 2655
+      }
+    },
+    "lighthouse_cli": {
+      "lcp_ms": 2585.121,
+      "fcp_ms": 944.414,
+      "cls": 0.008643820440073242,
+      "tbt_ms": 1467.5,
+      "si_ms": 1180.1062860000002,
+      "tti_ms": 5529.378000000001,
+      "performance_score": 0.71,
+      "page_load_ms": 393,
+      "dom_content_loaded_ms": 168
+    },
+    "errors": []
+  }
+]

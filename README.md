@@ -11,19 +11,20 @@ Automated daily Core Web Vitals tracking.
 - https://shakersa.com/
 - https://jo.bcitechstore.com/
 
-## Latest Results (2026-12-26)
+## Latest Results (2026-12-27)
 
 | URL | Perf (Mobile) | Perf (Desktop) | Page Load (Mobile) | Page Load (Desktop) | LCP (Mobile) | CLS (Mobile) |
 |-----|--------------|----------------|-------------------|--------------------|--------------|--------------|
-| iq.bcitechstore.com | 72 :orange_circle: | 90 :green_circle: | 10.71s | 10.57s | 4.90s | 0.013 |
-| ps.bcitechstore.com | 73 :orange_circle: | 92 :green_circle: | 10.42s | 10.70s | 5.04s | 0.000 |
-| www.tracking.me | 52 :orange_circle: | 69 :orange_circle: | 2.60s | 1.57s | 6.79s | 0.211 |
-| theeyesongroup.com | 92 :green_circle: | 100 :green_circle: | 3.64s | 497ms | 2.78s | 0.000 |
-| shakersa.com | 70 :orange_circle: | 61 :orange_circle: | 7.72s | 9.48s | 3.61s | 0.003 |
-| jo.bcitechstore.com | 68 :orange_circle: | 95 :green_circle: | 939ms | 1.15s | 14.49s | 0.001 |
+| iq.bcitechstore.com | 72 :orange_circle: | 90 :green_circle: | 10.50s | 10.57s | 5.04s | 0.010 |
+| ps.bcitechstore.com | 66 :orange_circle: | 94 :green_circle: | 10.60s | 10.44s | 9.61s | 0.003 |
+| www.tracking.me | 57 :orange_circle: | 72 :orange_circle: | 4.14s | 1.89s | 5.40s | 0.214 |
+| theeyesongroup.com | 86 :orange_circle: | 99 :green_circle: | 5.53s | 1.07s | 2.85s | 0.000 |
+| shakersa.com | 58 :orange_circle: | 83 :orange_circle: | 10.09s | 8.27s | 3.46s | 0.004 |
+| jo.bcitechstore.com | 69 :orange_circle: | 95 :green_circle: | 945ms | 723ms | 7.59s | 0.001 |
 
 ## Historical Reports
 
+- [2026-12-27](reports/2026-12-27.md)
 - [2026-12-26](reports/2026-12-26.md)
 - [2026-12-25](reports/2026-12-25.md)
 - [2026-12-24](reports/2026-12-24.md)
@@ -53,19 +54,18 @@ Automated daily Core Web Vitals tracking.
 - [2026-11-28](reports/2026-11-28.md)
 - [2026-11-27](reports/2026-11-27.md)
 - [2026-11-26](reports/2026-11-26.md)
-- [2026-11-25](reports/2026-11-25.md)
 
 ## Trend (Last 7 Days - Mobile Performance)
 
-| URL | 2026-12-20 | 2026-12-21 | 2026-12-22 | 2026-12-23 | 2026-12-24 | 2026-12-25 | 2026-12-26 |
+| URL | 2026-12-21 | 2026-12-22 | 2026-12-23 | 2026-12-24 | 2026-12-25 | 2026-12-26 | 2026-12-27 |
 |-----|------|------|------|------|------|------|------|
-| iq.bcitechstore.com | 71 | 57 | 74 | 72 | 72 | 75 | 72 |
-| ps.bcitechstore.com | 73 | 66 | 65 | 74 | 72 | 66 | 73 |
-| www.tracking.me | 53 | 58 | 55 | 50 | 49 | 52 | 52 |
-| theeyesongroup.com | 87 | 87 | 93 | 87 | 88 | 92 | 92 |
-| shakersa.com | 57 | 67 | 70 | 63 | 69 | 49 | 70 |
-| jo.bcitechstore.com | 70 | 68 | 69 | 71 | 68 | 67 | 68 |
+| iq.bcitechstore.com | 57 | 74 | 72 | 72 | 75 | 72 | 72 |
+| ps.bcitechstore.com | 66 | 65 | 74 | 72 | 66 | 73 | 66 |
+| www.tracking.me | 58 | 55 | 50 | 49 | 52 | 52 | 57 |
+| theeyesongroup.com | 87 | 93 | 87 | 88 | 92 | 92 | 86 |
+| shakersa.com | 67 | 70 | 63 | 69 | 49 | 70 | 58 |
+| jo.bcitechstore.com | 68 | 69 | 71 | 68 | 67 | 68 | 69 |
 
 ---
 
-_Last updated: 2026-12-26T12:27:14.041Z_
+_Last updated: 2026-12-27T12:42:04.504Z_
